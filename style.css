@@ -1,0 +1,27 @@
+h3{
+	text-align: center;
+	margin-bottom: 30px;
+}
+.form{
+	text-align: center;
+	margin-bottom: 30px;
+
+}
+
+.success-msg{
+	text-align: center;
+	margin-bottom: 30px;
+}
+
+button {
+    width: 100%;
+    align:center;
+
+
+}
+
+button:hover {
+    background-color: #7d6d5f;
+    transform: translateY(-1px);
+}
+
